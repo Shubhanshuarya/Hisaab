@@ -14,7 +14,7 @@ plugins {
 
 android {
     namespace = "app.hisaab.hisaab"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
